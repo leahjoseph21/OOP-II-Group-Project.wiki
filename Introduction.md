@@ -1,8 +1,8 @@
 
 ### Team Members
-•	Nickolei Maynard
-•	Sayaad Ali
-•	Leah Joseph
+* Nickolei Maynard
+* Sayaad Ali
+* Leah Joseph
 
 
 ### Project scope and Purpose

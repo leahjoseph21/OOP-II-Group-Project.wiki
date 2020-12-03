@@ -12,7 +12,7 @@
 ## [Implementation](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Implementation)	
 ### [How to run, Setup requirements](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Implementation)	
 ## [Testing and Evaluation](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Testing-and-Evaluation)	
-### [Test Cases and Suites}(https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Testing-and-Evaluation)	
+### [Test Cases and Suites](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Testing-and-Evaluation)	
 ### [Demo video link](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Testing-and-Evaluation)	
 
 

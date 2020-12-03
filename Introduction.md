@@ -1,4 +1,3 @@
-## Introduction:
 
 ### Team Members
 •	Nickolei Maynard

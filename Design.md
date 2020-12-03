@@ -10,7 +10,7 @@
 
 
 ### Class Diagram
-![alt text](https://github.com/leahjoseph21/OOP-II-Group-Project/blob/master/ClassDiagram1.png "Logo Title Text 1")
+![alt text](https://github.com/leahjoseph21/OOP-II-Group-Project/blob/master/ClassDiagram1.png "Class Diagram")
 
  
 

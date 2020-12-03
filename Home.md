@@ -1,5 +1,5 @@
 # Contents
-[## Introduction](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Introduction)	
+## [Introduction](https://github.com/leahjoseph21/OOP-II-Group-Project/wiki/Introduction)	
 ### Team Members	
 ### Project scope and Purpose	
 ## Analysis:	
